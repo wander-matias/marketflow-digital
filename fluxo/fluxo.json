@@ -13,58 +13,158 @@
         "Vi que você quer vender mais pela internet. Posso te fazer 2 perguntas rápidas para indicar o melhor caminho?"
       ],
       "opcoes": [
-        { "texto": "Pode perguntar", "proximo": "pergunta_nivel" },
-        { "texto": "Só quero ver o preço", "proximo": "oferta" }
+        {
+          "texto": "Pode perguntar",
+          "proximo": "pergunta_nivel"
+        },
+        {
+          "texto": "Só quero ver o preço",
+          "proximo": "oferta"
+        }
       ]
     },
     "pergunta_nivel": {
-      "mensagens": ["Você já vende pela internet hoje?"],
+      "mensagens": [
+        "Você já vende pela internet hoje?"
+      ],
       "opcoes": [
-        { "texto": "Ainda não", "salvar": { "nivel": "iniciante" }, "proximo": "pergunta_desafio" },
-        { "texto": "Sim, mas pouco", "salvar": { "nivel": "intermediario" }, "proximo": "pergunta_desafio" },
-        { "texto": "Sim, quero escalar", "salvar": { "nivel": "avancado" }, "proximo": "pergunta_desafio" }
+        {
+          "texto": "Ainda não",
+          "salvar": {
+            "nivel": "iniciante"
+          },
+          "proximo": "pergunta_desafio"
+        },
+        {
+          "texto": "Sim, mas pouco",
+          "salvar": {
+            "nivel": "intermediario"
+          },
+          "proximo": "pergunta_desafio"
+        },
+        {
+          "texto": "Sim, quero escalar",
+          "salvar": {
+            "nivel": "avancado"
+          },
+          "proximo": "pergunta_desafio"
+        }
       ]
     },
     "pergunta_desafio": {
-      "mensagens": ["Entendi! E qual é o seu maior desafio hoje?"],
+      "mensagens": [
+        "Entendi! E qual é o seu maior desafio hoje?"
+      ],
       "opcoes": [
-        { "texto": "Atrair clientes", "salvar": { "desafio": "trafego" }, "proximo": "oferta" },
-        { "texto": "Converter em vendas", "salvar": { "desafio": "conversao" }, "proximo": "oferta" },
-        { "texto": "Não sei por onde começar", "salvar": { "desafio": "inicio" }, "proximo": "oferta" }
+        {
+          "texto": "Atrair clientes",
+          "salvar": {
+            "desafio": "trafego"
+          },
+          "proximo": "oferta"
+        },
+        {
+          "texto": "Converter em vendas",
+          "salvar": {
+            "desafio": "conversao"
+          },
+          "proximo": "oferta"
+        },
+        {
+          "texto": "Não sei por onde começar",
+          "salvar": {
+            "desafio": "inicio"
+          },
+          "proximo": "oferta"
+        }
       ]
     },
     "oferta": {
-      "mensagens_por": {
-        "chave": "nivel",
-        "iniciante": ["Perfeito! O curso começa do zero, com o passo a passo para o seu primeiro anúncio."],
-        "intermediario": ["Ótimo! Você vai corrigir os erros que fazem o anúncio gastar e não vender."],
-        "avancado": ["Excelente! Tem módulo de escala, funil e análise de métricas para você crescer."],
-        "padrao": ["Resumindo: o curso ensina tráfego pago do zero até a escala."]
-      },
+      "mensagens_por": [
+        {
+          "chave": "nivel",
+          "iniciante": [
+            "Perfeito! O curso começa do zero, com o passo a passo para o seu primeiro anúncio."
+          ],
+          "intermediario": [
+            "Ótimo! Você vai corrigir os erros que fazem o anúncio gastar e não vender."
+          ],
+          "avancado": [
+            "Excelente! Tem módulo de escala, funil e análise de métricas para você crescer."
+          ],
+          "padrao": [
+            "Resumindo: o curso ensina tráfego pago do zero até a escala."
+          ]
+        },
+        {
+          "chave": "desafio",
+          "trafego": [
+            "Como o seu desafio é atrair clientes, o módulo de anúncios mostra como chegar em quem já quer comprar."
+          ],
+          "conversao": [
+            "Como o seu desafio é converter, você vai aprender a montar página e abordagem que transformam visita em venda."
+          ],
+          "inicio": [
+            "Sem saber por onde começar? As 30 aulas seguem um passo a passo, uma etapa por vez."
+          ],
+          "padrao": []
+        }
+      ],
       "mensagens": [
         "O Mestre do Tráfego tem 30 aulas, suporte e acesso por 1 ano.",
         "Investimento: {{produto.preco}}"
       ],
       "opcoes": [
-        { "texto": "Quero ver a página", "proximo": "fechamento" },
-        { "texto": "Falar com atendente", "proximo": "atendente" },
-        { "texto": "Tenho uma dúvida", "proximo": "duvidas" }
+        {
+          "texto": "Quero ver a página",
+          "proximo": "fechamento"
+        },
+        {
+          "texto": "Falar com atendente",
+          "proximo": "atendente"
+        },
+        {
+          "texto": "Tenho uma dúvida",
+          "proximo": "duvidas"
+        }
       ]
     },
     "duvidas": {
-      "mensagens": ["Claro! Qual é a sua dúvida?"],
+      "mensagens": [
+        "Claro! Qual é a sua dúvida?"
+      ],
       "opcoes": [
-        { "texto": "Tem garantia?", "proximo": "resp_garantia" },
-        { "texto": "Como é o pagamento?", "proximo": "resp_pagamento" }
+        {
+          "texto": "Tem garantia?",
+          "proximo": "resp_garantia"
+        },
+        {
+          "texto": "Como é o pagamento?",
+          "proximo": "resp_pagamento"
+        }
       ]
     },
     "resp_garantia": {
-      "mensagens": ["Tem sim! 7 dias de garantia. Se não gostar, devolvemos o valor."],
-      "opcoes": [{ "texto": "Quero ver a página", "proximo": "fechamento" }]
+      "mensagens": [
+        "Tem sim! 7 dias de garantia. Se não gostar, devolvemos o valor."
+      ],
+      "opcoes": [
+        {
+          "texto": "Quero ver a página",
+          "proximo": "fechamento"
+        }
+      ]
     },
     "resp_pagamento": {
-      "mensagens": ["Aceitamos Pix, cartão em até 12x e boleto."],
-      "opcoes": [{ "texto": "Quero ver a página", "proximo": "fechamento" }]
+      "mensagens": [
+        "Aceitamos Pix, cartão em até 12x e boleto."
+      ],
+      "opcoes": [
+        {
+          "texto": "Quero ver a página",
+          "proximo": "fechamento"
+        }
+      ]
     },
     "fechamento": {
       "mensagens": [
@@ -74,7 +174,9 @@
       "fim": true
     },
     "atendente": {
-      "mensagens": ["Certo! Vou chamar um atendente. Em instantes alguém continua com você. 🙂"],
+      "mensagens": [
+        "Certo! Vou chamar um atendente. Em instantes alguém continua com você. 🙂"
+      ],
       "fim": true
     }
   }
